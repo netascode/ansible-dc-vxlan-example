@@ -11,4 +11,4 @@ collections:
   - name: cisco.dcnm
     version: 3.14.0
   - name: cisco.nac_dc_vxlan
-    version: 0.10.0
+    version: 0.11.0
